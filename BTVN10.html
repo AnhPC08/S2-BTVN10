@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Chi tiết Hóa đơn và Đánh giá</title>
+  </head>
+  <body>
+    <h1>Chi tiết Hóa đơn Mua hàng</h1>
+
+    <table>
+      <caption>
+        Hóa đơn điện tử #HD-20260310
+      </caption>
+
+      <thead>
+        <tr>
+          <th scope="col">Tên sản phẩm</th>
+          <th scope="col">Chi tiết</th>
+          <th scope="col">Đơn giá</th>
+          <th scope="col">Thành tiền</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Áo thun Lập trình viên</td>
+          <td>
+            <ul>
+              <li>Màu sắc: Đen</li>
+              <li>Kích cỡ: XL</li>
+              <li>Chất liệu: Cotton 100%</li>
+            </ul>
+          </td>
+          <td align="center">250.000đ</td>
+          <td align="center">250.000đ</td>
+        </tr>
+
+        <tr>
+          <td>Bàn phím cơ bản</td>
+          <td>
+            <ul>
+              <li>Switch: Red</li>
+              <li>Layout: TKL</li>
+            </ul>
+          </td>
+          <td align="center">800.000đ</td>
+          <td align="center">800.000đ</td>
+        </tr>
+      </tbody>
+
+      <tfoot>
+        <tr>
+          <td colspan="4" align="right">
+            <strong>Tổng tiền thanh toán: 1.050.000đ</strong>
+          </td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <hr />
+    <h2>Đánh giá trải nghiệm mua hàng</h2>
+
+    <form action="#" method="POST">
+      <fieldset>
+        <legend>Phản hồi của bạn</legend>
+
+        <p>
+          <label for="star-rating">Mức độ hài lòng:</label>
+          <select id="star-rating" name="star-rating">
+            <option value="">-- Vui lòng chọn số sao --</option>
+            <option value="1">1 sao</option>
+            <option value="2">2 sao</option>
+            <option value="3">3 sao</option>
+            <option value="4">4 sao</option>
+            <option value="5">5 sao</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="feedback-text">Lời nhận xét chi tiết:</label><br />
+          <textarea
+            id="feedback-text"
+            name="feedback-text"
+            rows="5"
+            cols="60"
+            placeholder="Hãy chia sẻ trải nghiệm của bạn về sản phẩm và dịch vụ..."
+          ></textarea>
+        </p>
+
+        <button type="submit">Gửi phản hồi</button>
+      </fieldset>
+    </form>
+  </body>
+</html>
